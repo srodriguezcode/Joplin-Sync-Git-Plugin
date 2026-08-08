@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "es2020",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "outDir": "dist",
+    "rootDir": ".",
+    "baseUrl": ".",
+    "paths": {
+      "api": [
+        "./api"
+      ],
+      "api/*": [
+        "./api/*"
+      ]
+    }
+  },
+  "include": [
+    "src/**/*.ts",
+    "api/**/*.d.ts"
+  ]
+}

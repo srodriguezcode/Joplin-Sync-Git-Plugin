@@ -1,0 +1,28 @@
+{
+  "name": "joplin-plugin-sync-git-push",
+  "version": "1.1.0",
+  "description": "Commit and push a local Joplin backup repository when Joplin sync completes.",
+  "scripts": {
+    "dist": "webpack --env joplin-plugin-config=buildMain && webpack --env joplin-plugin-config=createArchive"
+  },
+  "keywords": [
+    "joplin-plugin"
+  ],
+  "license": "MIT",
+  "files": [
+    "publish"
+  ],
+  "devDependencies": {
+    "@joplin/lib": "~2.14",
+    "@types/node": "^20.17.57",
+    "chalk": "^4.1.2",
+    "copy-webpack-plugin": "^11.0.0",
+    "fs-extra": "^11.2.0",
+    "glob": "^10.4.5",
+    "tar": "^7.4.3",
+    "ts-loader": "^9.5.1",
+    "typescript": "^5.9.3",
+    "webpack": "^5.102.1",
+    "webpack-cli": "^6.0.1"
+  }
+}

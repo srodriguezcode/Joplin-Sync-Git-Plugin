@@ -1,0 +1,21 @@
+{
+  "manifest_version": 1,
+  "id": "com.sergio.JoplinSyncGitPush",
+  "app_min_version": "2.13",
+  "version": "1.1.0",
+  "name": "Joplin Sync Git Push",
+  "description": "Commits and pushes a local backup repository after Joplin synchronisation completes.",
+  "author": "sergio",
+  "homepage_url": "https://github.com/srodriguezcode/Joplin-Sync-Git-Plugin",
+  "repository_url": "https://github.com/srodriguezcode/Joplin-Sync-Git-Plugin",
+  "keywords": [
+    "sync",
+    "git",
+    "backup"
+  ],
+  "categories": [
+    "files"
+  ],
+  "screenshots": [],
+  "icons": {}
+}
